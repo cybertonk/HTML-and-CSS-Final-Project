@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="description" content="Types of Trees" />
+<meta name="keywords" content="birch, ash, sycamore" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Favorite Trees</title>
+<link rel="stylesheet" href="css/indexscreentrees.css" media="all"/>
+<link rel="stylesheet" href="css/indexprinttrees.css" media="print"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+<div id="mySidenav" class="sidenav">
+<a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+<a href="https://www.pinterest.com"><i class="fa fa-pinterest"> Pinterest</i></a>
+<a href="https://www.linkedin.com"><i class="fa fa-linkedin-square"> Linkedin</i></a>
+<a href="https://www.youtube.com"><i class="fa fa-youtube"> YouTube</i></a>
+<a href="https://www.instagram.com"><i class="fa fa-instagram"> Instagram</i></a>
+</div>
+<div id="main">
+	<span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; open</span>
+</div>
+<script>
+function openNav() { 
+document.getElementById("mySidenav").style.width = "250px"; 
+document.getElementById("main").style.marginLeft = "250px"; 
+} 
+function closeNav() { 
+document.getElementById("mySidenav").style.width = "0"; 
+document.getElementById("main").style.marginLeft= "0"; 
+} 
+</script>
+<header>
+ 	<img src="media/index.pretty.jpg" style="float:right; max-width:150px;" alt="Pretty Trees">
+ <h1>My Favorite Trees</h1>
+ </header>
+<article class="row">
+<nav class="col-3 col-m-3">
+	<ul>
+	<li><a href="index.html.html">About the Forest</a></li>
+	<li><a href="index-birchtrees.html">Birch Tree</a></li>
+	<li><a href="index-ash.html">Ash Tree</a></li>
+	<li><a href="index-sycamore.html">Sycamore Tree</a></li>
+	</ul>
+	<img src="media/index.treeforms.jpg" style="background-position:lower left; width:100%;" alt="Tree Forms">
+</nav>
+<section class="col-6 col-m-9">
+   Forests are among the most complex ecosystems in the world, and they exhibit extensive vertical stratification. 
+   Conifer forests have the simplest structure: a tree layer rising to about 30 meters (98 feet), a shrub layer that is spotty or even absent, 
+   and a ground layer covered with lichens, mosses, and liverworts. Deciduous forests are more complex; 
+   the tree canopy is divided into upper and lower stories, while rainforest canopies are divided into at least three strata. 
+   The forest floor in both of these forests consists of a layer of organic matter overlying mineral soil. 
+   The humus layer of tropical soils is affected by the high levels of heat and humidity, which quickly decompose whatever organic matter exists. 
+   Fungi on the soil surface play an important role in the availability and distribution of nutrients, particularly in the northern coniferous forests. 
+   Some species of fungi live in partnership with the tree roots, while others are parasitically destructive.
+</section>
+<aside class="col-3 col-m-12">
+   <img alt="Birch Tree"  src="media/index.birch.jpg" style="padding:10px; max-width:100%;" /> 
+   <br />
+	<img alt="Ash Tree" src="media/index.ash.jpg"  style="padding:10px; max-width:100%;" /> 
+	<br/>
+	<img alt="Sycamore Tree" src="media/index.sycamore.jpg"  style="padding:10px; max-width:100%;" /> 
+	<br/>
+</aside>
+</article>
+<footer> 
+	<p>&copy; Jonathan Tonk</p>
+	<p>tonkj@mail.nmc.edu</p>
+</footer>
+</body>
+</html>
